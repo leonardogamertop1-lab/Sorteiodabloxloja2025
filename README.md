@@ -1,0 +1,1 @@
+# Sorteiodabloxloja2025
